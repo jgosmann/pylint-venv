@@ -5,6 +5,21 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [3.0.5] - 2026-12-29
+
+### Added
+
+- Official support for Python 3.14 and 3.15.
+
+### Changed
+
+- Migrated to uv and nested package structure.
+
+### Removed
+
+- Official support for Python 3.7 to 3.9 removed, but without any code changes these versions will continue to work for now.
+
+
 ## [3.0.4] - 2024-10-27
 
 ### Added
