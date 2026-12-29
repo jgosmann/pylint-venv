@@ -478,7 +478,7 @@ wheels = [
 [[package]]
 name = "pylint-venv"
 version = "3.0.4"
-source = { editable = "." }
+source = { virtual = "." }
 
 [package.dev-dependencies]
 dev = [
