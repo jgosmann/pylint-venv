@@ -1,40 +1,53 @@
-[tool.poetry]
-authors = ["Jan Gosmann <jan@hyper-world.de>", "Federico Jaramillo <federicojaramillom@gmail.com>"]
-classifiers = [
-  'Development Status :: 5 - Production/Stable',
-  'Environment :: Plugins',
-  'Intended Audience :: Developers',
-  'License :: OSI Approved :: MIT License',
-  'Programming Language :: Python',
-  'Programming Language :: Python :: 3',
-  'Programming Language :: Python :: 3.7',
-  'Programming Language :: Python :: 3.8',
-  'Programming Language :: Python :: 3.9',
-  'Programming Language :: Python :: 3.10',
-  'Programming Language :: Python :: 3.11',
-  'Programming Language :: Python :: 3.12',
-  'Programming Language :: Python :: 3.13',
-  'Programming Language :: Python :: Implementation :: CPython',
-  'Programming Language :: Python :: Implementation :: PyPy',
-  'Topic :: Software Development',
-]
-description = "pylint-venv provides a Pylint init-hook to use the same Pylint installation with different virtual environments."
-homepage = "https://github.com/jgosmann/pylint-venv/"
-include = ["pylint_venv.py", {path = "CHANGES.md", format = "sdist"}]
-keywords = ["pylint", "virtualenv", "venv"]
-license = "MIT"
-maintainers = ["Jan Gosmann <jan@hyper-world.de>"]
+[project]
 name = "pylint-venv"
-readme = "README.rst"
-repository = "https://github.com/jgosmann/pylint-venv/"
 version = "3.0.4"
+description = "pylint-venv provides a Pylint init-hook to use the same Pylint installation with different virtual environments."
+authors = [
+    { name = "Jan Gosmann", email = "jan@hyper-world.de" },
+    { name = "Federico Jaramillo", email = "federicojaramillom@gmail.com" },
+]
+requires-python = ">=3.7.2,<4"
+readme = "README.rst"
+license = "MIT"
+maintainers = [{ name = "Jan Gosmann", email = "jan@hyper-world.de" }]
+keywords = [
+    "pylint",
+    "virtualenv",
+    "venv",
+]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Environment :: Plugins",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.7",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: Implementation :: CPython",
+    "Programming Language :: Python :: Implementation :: PyPy",
+    "Topic :: Software Development",
+    "Programming Language :: Python :: 3.14",
+]
 
-[tool.poetry.dependencies]
-python = "^3.7.2"
+[project.urls]
+Homepage = "https://github.com/jgosmann/pylint-venv/"
+Repository = "https://github.com/jgosmann/pylint-venv/"
 
-[tool.poetry.dev-dependencies]
-pylint = '>=2.14.0'
+[dependency-groups]
+dev = ["pylint>=2.14.0"]
+
+[tool.uv.build-backend]
+source-include = [
+    "src/pylint_venv/__init__.py",
+    "CHANGES.md",
+]
 
 [build-system]
-build-backend = "poetry.core.masonry.api"
-requires = ["poetry-core>=1.0.0"]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
