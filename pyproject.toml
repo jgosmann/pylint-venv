@@ -1,6 +1,6 @@
 [project]
 name = "pylint-venv"
-version = "3.0.5"
+version = "3.0.6"
 description = "pylint-venv provides a Pylint init-hook to use the same Pylint installation with different virtual environments."
 authors = [
     { name = "Jan Gosmann", email = "jan@hyper-world.de" },
